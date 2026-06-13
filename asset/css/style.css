@@ -1,0 +1,150 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+ol,ul{
+    list-style:none;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    max-width: 1196px;
+    margin:auto;
+}
+.row{
+    display:flex;
+    flex-wrap:wrap;
+}
+ .btn-primary{
+    background-color: black;
+    color: #fff;
+    padding: 24px 64px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 30px;
+}
+/*----------------navitems----------------*/
+.justyfy-content{
+    justify-content: space-between;
+}
+header nav .row{
+    padding: 20px 0px;
+}
+header nav .menu a{
+    margin:0px 12px;
+    color: #000000;
+}
+header nav .menu a:hover{
+    color: #353030;
+}
+/*----------------navitems end---------------*/
+/*----------------Banner items----------------*/
+section{
+    padding: 54px 0px;
+}
+section .cnt{
+    width:60%;
+}
+section  .img{
+    width:30%
+}
+section .cnt h6{
+    font-size: 20px;
+line-height: 150%;
+color: black;
+}
+section .cnt h1{
+font-weight: 600;
+font-size: 68px;
+color: var(--black);
+margin: 24px 0px;
+}
+section .cnt p{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: black;
+}
+/*----------------Banner items----------------*/
+/*----------------Brand items----------------*/
+section .img a{
+    display:flex;
+    justify-content: center;
+}
+   
+
+section .brand{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    gap:20px;
+}
+.brand img{
+   padding:60px;
+   height: auto;
+}
+/*----------------Brand items----------------*/
+/*----------------Box items----------------*/
+
+
+
+
+section .box {
+    padding: 64px 101px 64px 16px;
+    text-align: center;
+}
+
+.box h6 {
+    font-weight: 600;
+    font-size: 27px;
+    line-height: 156%;
+    color: black;
+    margin: 42px 0 12px;
+    text-align: center;
+}
+
+.box p {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 159%;
+    color: black;
+}
+/*----------------Box items----------------*/
+.portfolio {
+    padding: 80px 0;
+    
+}
+
+.portfolio h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+
+
+.box-produck {
+    width: 33.33%;
+    padding: 15px;
+}
+
+.box-produck img {
+    width: 100%;
+    display: block;
+}
+
+.box-produck h3 {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.box-produck p {
+    font-size: 16px;
+    color: #666;
+}
